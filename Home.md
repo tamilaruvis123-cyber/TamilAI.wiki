@@ -1,4 +1,4 @@
-# TamilAI
+## TamilAI
 
 This repository contains my learning notes related to Artificial Intelligence and Data Science.  
 
